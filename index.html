@@ -12,19 +12,19 @@
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="46" height="46"><b>CamBioLogics</b></a>
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="46" height="46"><span><b>CamBioLogics</b><span class="tagline">Engineering <i>Intelligence</i> into Cell &amp; Gene Therapy</span></span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="cambiologics-about-us.html">About</a></li>
         <li><button class="sub-toggle" aria-expanded="false">Services</button>
           <ul class="sub">
             <li><a href="cambiologics-services.html#consulting">Consulting</a></li>
-            <li><a href="cambiologics-services.html#hospital-lab">Hospital and laboratory management<small>Launching in 2027</small></a></li>
             <li class="group">Platforms</li>
             <li><a href="https://carchitect.sustainsys.co.uk/demo/login" target="_blank" rel="noopener">CARchitect<small>CAR construct design, live demo</small></a></li>
             <li><a href="cambiologics-predict-mab.html">PREDICT-mAb<small>Antibody optimisation</small></a></li>
@@ -42,29 +42,26 @@
 </header>
 <main id="main">
 <section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true"><source src="Cambio_video.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <div>
-      <h1>Engineering intelligence into cell and gene therapy</h1>
-      <p class="lead">CamBioLogics is a Cambridge biotechnology company. We build AI software for designing CAR constructs, optimising antibodies and analysing cells and genomes, and we advise teams developing biologics.</p>
-      <div class="actions"><a class="btn" href="https://carchitect.sustainsys.co.uk/demo/login" target="_blank" rel="noopener">Try the CARchitect demo</a><a class="btn ghost" href="cambiologics-services.html">See our services</a></div>
-    </div>
-    <figure class="figure">
-<div class="cells">
-  <img class="tcell" src="assets/img/t-lymphocyte.svg" alt="" width="128" height="131">
-  <img class="ccell" src="assets/img/cancer-cell.svg" alt="" width="156" height="173">
-</div>
-<figcaption>A T cell (blue) meeting a cancer cell: the encounter that CAR therapies are engineered for. Illustrations from Servier Medical Art, CC BY 3.0, via Bioicons.</figcaption>
-</figure>
+    <h1>Design next-generation <em>cell and gene therapies</em></h1>
+    <p class="lead">CamBioLogics is a Cambridge biotechnology company. We build AI software for designing CAR constructs, optimising antibodies and analysing cells and genomes, and we advise teams developing biologics.</p>
+    <div class="actions"><a class="btn" href="https://carchitect.sustainsys.co.uk/demo/login" target="_blank" rel="noopener">Try the CARchitect demo</a><a class="btn ghost" href="cambiologics-services.html">See our services</a></div>
   </div>
 </section>
 
 <section class="section mist">
   <div class="wrap">
-    <div class="section-head"><h2>What we do</h2><p>Biological data has grown faster than the methods used to interpret it. We were founded by biologists with backgrounds in genetics, antibody research and biotechnology to apply machine learning to that problem.</p></div>
+    <div class="split intro"><div><h2>What we do</h2><p class="lead" style="margin-top:16px">Biological data has grown faster than the methods used to interpret it. We were founded by biologists with backgrounds in genetics, antibody research and biotechnology to apply machine learning to that problem.</p></div><figure class="figure">
+<div class="cells">
+  <img class="tcell" src="assets/img/t-lymphocyte.svg" alt="" width="128" height="131">
+  <img class="ccell" src="assets/img/cancer-cell.svg" alt="" width="156" height="173">
+</div>
+<figcaption>A T cell (blue) meeting a cancer cell: the encounter that CAR therapies are engineered for. Illustrations from Servier Medical Art, CC BY 3.0, via Bioicons.</figcaption>
+</figure></div>
     <div class="rows">
       <div class="row"><h3>AI platforms</h3><p>Software for four problems in biologics: CAR construct design, antibody developability, cell therapy analysis and variant interpretation in rare disease.</p><a class="go" href="cambiologics-platforms.html">View platforms</a></div>
       <div class="row"><h3>Consulting</h3><p>AI strategy for biologics pipelines, CAR-T and CAR-NK design, computational antibody engineering, and machine-learning implementation, from a short discovery workshop to a retained partnership.</p><a class="go" href="cambiologics-services.html#consulting">View consulting</a></div>
-      <div class="row"><div><h3>Hospital and laboratory management</h3><span class="tag">Launching in 2027</span></div><p>From 2027 we will also offer laboratory operations set-up, clinical governance and data governance services for clinical and research organisations in the UK and India.</p><a class="go" href="cambiologics-services.html#hospital-lab">Read the plan</a></div>
     </div>
   </div>
 </section>
@@ -130,6 +127,7 @@
         <li><a href="cambiologics-cellcipher.html">CellCipher</a></li>
         <li><a href="cambiologics-genspy.html">GenSpy</a></li></ul></div>
       <div><h4>Company</h4><ul>
+        <li><a href="index.html">Home</a></li>
         <li><a href="cambiologics-about-us.html">About</a></li>
         <li><a href="cambiologics-services.html">Services</a></li>
         <li><a href="team.html">Team</a></li>
@@ -145,6 +143,8 @@
 (function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
 document.querySelectorAll('.sub-toggle').forEach(function(t){t.addEventListener('click',function(){var o=t.parentNode.classList.toggle('open');t.setAttribute('aria-expanded',o);});});
+var hd=document.querySelector('.site-header');function sc(){hd.classList.toggle('solid',window.scrollY>40||n.classList.contains('open'));}window.addEventListener('scroll',sc,{passive:true});b.addEventListener('click',sc);sc();
+var v=document.querySelector('.hero-video');if(v&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.nav .open').forEach(function(x){x.classList.remove('open');});n.classList.remove('open');}});})();
 </script>
 </body>

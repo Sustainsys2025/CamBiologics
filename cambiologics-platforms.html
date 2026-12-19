@@ -16,15 +16,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="46" height="46"><b>CamBioLogics</b></a>
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="46" height="46"><span><b>CamBioLogics</b><span class="tagline">Engineering <i>Intelligence</i> into Cell &amp; Gene Therapy</span></span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <ul>
+        <li><a href="index.html">Home</a></li>
         <li><a href="cambiologics-about-us.html">About</a></li>
         <li><button class="sub-toggle" aria-expanded="false">Services</button>
           <ul class="sub">
             <li><a href="cambiologics-services.html#consulting">Consulting</a></li>
-            <li><a href="cambiologics-services.html#hospital-lab">Hospital and laboratory management<small>Launching in 2027</small></a></li>
             <li class="group">Platforms</li>
             <li><a href="https://carchitect.sustainsys.co.uk/demo/login" target="_blank" rel="noopener">CARchitect<small>CAR construct design, live demo</small></a></li>
             <li><a href="cambiologics-predict-mab.html">PREDICT-mAb<small>Antibody optimisation</small></a></li>
@@ -59,6 +59,7 @@
         <li><a href="cambiologics-cellcipher.html">CellCipher</a></li>
         <li><a href="cambiologics-genspy.html">GenSpy</a></li></ul></div>
       <div><h4>Company</h4><ul>
+        <li><a href="index.html">Home</a></li>
         <li><a href="cambiologics-about-us.html">About</a></li>
         <li><a href="cambiologics-services.html">Services</a></li>
         <li><a href="team.html">Team</a></li>
@@ -74,6 +75,8 @@
 (function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
 document.querySelectorAll('.sub-toggle').forEach(function(t){t.addEventListener('click',function(){var o=t.parentNode.classList.toggle('open');t.setAttribute('aria-expanded',o);});});
+var hd=document.querySelector('.site-header');function sc(){hd.classList.toggle('solid',window.scrollY>40||n.classList.contains('open'));}window.addEventListener('scroll',sc,{passive:true});b.addEventListener('click',sc);sc();
+var v=document.querySelector('.hero-video');if(v&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.nav .open').forEach(function(x){x.classList.remove('open');});n.classList.remove('open');}});})();
 </script>
 </body>

@@ -48,6 +48,7 @@ p { margin: 0 0 1em; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: var(--s3); }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; }
 .brand img { width: 46px; height: 46px; }
+.brand > span { text-align: center; }
 .brand b { display: block; font: 600 1.22rem/1 var(--sans); letter-spacing: -0.01em; }
 .brand .tagline { display: block; margin-top: 5px; font: 600 .56rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .brand .tagline i { font-style: normal; color: var(--coral); }

@@ -214,7 +214,7 @@ Tested and compatible with:
 ## 📞 Contact Information
 
 **CamBioLogics**
-- Email: CamBiologics@cantab.net
+- Email: info@cambiologics.com
 - Location: Cambridge, UK
 - Website: CamBiologics.com
 

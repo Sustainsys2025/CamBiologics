@@ -9,7 +9,7 @@
 **CamBioLogics** is a Cambridge, UK-based biotechnology company specializing in AI-driven solutions for antibody engineering, cellular therapy, and rare disease diagnostics.
 
 - **Domain:** [cambiologics.com](https://cambiologics.com) (hosted via GitHub Pages, CNAME configured)
-- **Email:** CamBiologics@cantab.net
+- **Email:** info@cambiologics.com
 - **Location:** Cambridge, UK
 - **Founded:** 2025
 

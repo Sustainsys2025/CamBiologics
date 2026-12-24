@@ -136,7 +136,7 @@ p { margin: 0 0 1em; }
 
 /* founder */
 .founder { display: grid; grid-template-columns: 240px 1fr; gap: var(--s5); align-items: center; }
-.portrait { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: 50%; background: #fff; }
+.portrait { width: 100%; height: auto; aspect-ratio: 1; }
 .founder blockquote { margin: 0; }
 .founder .name { margin-top: var(--s3); }
 
@@ -152,14 +152,14 @@ p { margin: 0 0 1em; }
 /* team */
 .role { color: var(--teal); font-weight: 500; }
 .leader { display: grid; grid-template-columns: 300px 1fr; gap: var(--s5); align-items: center; }
-.leader img { width: 100%; height: auto; border-radius: 6px; }
+.leader img { width: 100%; height: auto; }
 .leader .role { margin: 10px 0 var(--s3); font-size: 1.05rem; }
 .mini { font: 600 1rem/1.3 var(--sans); margin-top: var(--s3); }
 .expertise { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 0; }
 .expertise li + li { border-left: 1px solid var(--line); margin-left: 16px; padding-left: 16px; }
 .advisers { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .advisers li { display: grid; grid-template-columns: 168px 4fr 6fr; gap: var(--s4); align-items: center; padding: var(--s4) 0; border-bottom: 1px solid var(--line); }
-.advisers img { width: 168px; height: 168px; border-radius: 6px; }
+.advisers img { width: 168px; height: 168px; }
 .advisers .role { margin: 8px 0 0; }
 .advisers .on { margin: 0; }
 .advisers .on b { color: var(--ink); font-weight: 600; }

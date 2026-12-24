@@ -1,10 +1,10 @@
-# CamBioLogics Website
+# CamBiologics Website
 
 A premium, modern biotechnology company website showcasing AI-powered biological solutions. Built with pure HTML5, CSS3, and vanilla JavaScript - no frameworks required.
 
 ## 🧬 Overview
 
-CamBioLogics is a Cambridge, UK-based biotechnology company specializing in AI-driven solutions for antibody engineering, cellular therapy, and rare disease diagnostics. This website features an elegant, professional design with smooth animations and interactive elements.
+CamBiologics is a Cambridge, UK-based biotechnology company specializing in AI-driven solutions for antibody engineering, cellular therapy, and rare disease diagnostics. This website features an elegant, professional design with smooth animations and interactive elements.
 
 ## ✨ Features
 
@@ -213,18 +213,18 @@ Tested and compatible with:
 
 ## 📞 Contact Information
 
-**CamBioLogics**
+**CamBiologics**
 - Email: info@cambiologics.com
 - Location: Cambridge, UK
 - Website: CamBiologics.com
 
 ## 📝 License
 
-All content and code © 2025 CamBioLogics. All rights reserved.
+All content and code © 2025 CamBiologics. All rights reserved.
 
 ## 🤝 Contributing
 
-This is a corporate website. For inquiries about contributions or modifications, please contact CamBioLogics directly.
+This is a corporate website. For inquiries about contributions or modifications, please contact CamBiologics directly.
 
 ## 📚 Additional Notes
 
@@ -254,6 +254,6 @@ Potential additions for future versions:
 
 ---
 
-**Built with ❤️ for CamBioLogics**
+**Built with ❤️ for CamBiologics**
 
 *Advancing biotechnology through AI*

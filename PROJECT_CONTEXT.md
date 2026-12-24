@@ -1,12 +1,12 @@
-# CamBioLogics — Project Context
+# CamBiologics — Project Context
 
-> **Purpose:** This document captures the full context of the CamBioLogics website project so any future conversation can quickly understand the codebase, design system, team, and architecture.
+> **Purpose:** This document captures the full context of the CamBiologics website project so any future conversation can quickly understand the codebase, design system, team, and architecture.
 
 ---
 
 ## 1. Company Overview
 
-**CamBioLogics** is a Cambridge, UK-based biotechnology company specializing in AI-driven solutions for antibody engineering, cellular therapy, and rare disease diagnostics.
+**CamBiologics** is a Cambridge, UK-based biotechnology company specializing in AI-driven solutions for antibody engineering, cellular therapy, and rare disease diagnostics.
 
 - **Domain:** [cambiologics.com](https://cambiologics.com) (hosted via GitHub Pages, CNAME configured)
 - **Email:** info@cambiologics.com
@@ -141,8 +141,6 @@ The main CARchitect web app — a CAR construct designer where authenticated use
 | Name | Role |
 |------|------|
 | **Dr. Vikash Singh** | Founder & Chief Scientific Officer |
-| **Shalu Grewal** | Director |
-| **Dr. Suman Dhanda** | Business Development Officer, Head India |
 | **Satyawan S. (Satya)** | Chief Technology Officer |
 
 ### Advisory Board

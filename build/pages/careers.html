@@ -1,0 +1,47 @@
+---
+title: Careers and internships | CamBiologics
+desc: Apply for an internship at CamBiologics in computational biology, antibody engineering, CAR design or machine learning.
+nav: company
+out: careers.html
+---
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Company / Careers</p>
+    <h1>Challenge convention. Create possibilities.</h1>
+    <p class="lead">Join a scientific vision built around curiosity, creative problem-solving and technological innovation. We welcome interest from individuals passionate about computational biotechnology and the future of biological discovery.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="lede reveal">
+      <div>
+        <p class="eyebrow"><span class="n">01</span> Internships</p>
+        <h2>Where interns contribute</h2>
+      </div>
+      <p>We currently take internship applications from students and recent graduates. Choose the area closest to your studies — you can tell us more in the form. Every area sits against a real technology, so the work is part of something that continues after you leave.</p>
+    </div>
+    <div class="features reveal">
+      <div><h3>Computational biology and genomics</h3><p>Variant interpretation, single-cell data and bioinformatics pipelines, linked to GenSpy and CellCipher.</p></div>
+      <div><h3>Antibody and protein engineering</h3><p>Sequence and structure analysis for molecular optimisation, linked to PREDICT-mAb.</p></div>
+      <div><h3>CAR design and cell therapy</h3><p>CAR components, construct design and the literature behind them, linked to CARchitect and the digital twins.</p></div>
+      <div><h3>Machine learning and software</h3><p>Model development, data engineering and the tools scientists actually use day to day.</p></div>
+    </div>
+    <div class="actions reveal"><a class="btn" href="#apply-form">Apply for an internship</a></div>
+  </div>
+</section>
+
+<section class="section mist" id="apply-form"><div class="wrap"><div class="apply"><div><h2>Internship application</h2><p style="margin-top:16px">Have these ready:</p><ul><li>Your CV, ideally as a PDF</li><li>Your course and graduation date</li><li>The dates you are available</li></ul><p>Questions first? Write to <a href="mailto:info@cambiologics.com">info@cambiologics.com</a>.</p></div><div><form id="apply" class="form" action="https://formsubmit.co/info@cambiologics.com" method="POST" enctype="multipart/form-data"><input type="hidden" name="_subject" value="Internship application"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://cambiologics.com/careers.html?sent=1#apply-form"><p class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p><fieldset><legend>About you</legend><div class="grid2"><div class="field "><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required ></div><div class="field "><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required ></div><div class="field "><label for="phone">Phone number <span>(optional)</span></label><input id="phone" name="Phone" type="tel" autocomplete="tel" ></div><div class="field "><label for="location">Where you are based</label><input id="location" name="Based in" type="text" required placeholder="City and country"></div></div></fieldset><fieldset><legend>Your studies</legend><div class="grid2"><div class="field "><label for="university">University or institution</label><input id="university" name="University" type="text" autocomplete="organization" required ></div><div class="field "><label for="course">Course or subject</label><input id="course" name="Course" type="text" required ></div><div class="field "><label for="level">Level of study</label><select id="level" name="Level of study" required><option value="">Choose one</option><option>Undergraduate</option><option>Master’s</option><option>PhD</option><option>Recent graduate</option><option>Other</option></select></div><div class="field "><label for="graduation">Graduation date, or expected date</label><input id="graduation" name="Graduation" type="month" required placeholder="YYYY-MM"></div></div></fieldset><fieldset><legend>The internship</legend><div class="grid2"><div class="field "><label for="area">Area of interest</label><select id="area" name="Area of interest" required><option value="">Choose one</option><option>Computational biology and genomics</option><option>Antibody and protein engineering</option><option>CAR design and cell therapy</option><option>Machine learning and software</option></select></div><div class="field "><label for="start">Earliest start date</label><input id="start" name="Earliest start" type="date" required placeholder="YYYY-MM-DD"></div><div class="field "><label for="duration">How long you are available</label><input id="duration" name="Available for" type="text" required placeholder="For example, 12 weeks"></div><div class="field "><label for="link">LinkedIn or portfolio link <span>(optional)</span></label><input id="link" name="Link" type="url" placeholder="https://"></div><div class="field wide"><label for="why">Why this area interests you, and what you would bring</label><textarea id="why" name="Motivation" rows="6" maxlength="1200" required aria-describedby="whyc"></textarea><p class="hint" id="whyc">Up to 1,200 characters.</p></div><div class="field wide"><label for="cv">Your CV</label><input id="cv" name="attachment" type="file" required accept=".pdf,.doc,.docx" aria-describedby="cvh"><p class="hint" id="cvh">PDF or Word, up to 5 MB.</p></div></div></fieldset><p class="err" id="err" role="alert" hidden></p><button class="btn" type="submit">Send application</button><p class="hint">After a quick check that you are not a robot, your answers and CV go to info@cambiologics.com by email. FormSubmit, an outside service, delivers the message for us.</p><p class="hint">If the form does not work for you, email your CV and these details to <a href="mailto:info@cambiologics.com?subject=Internship%20application">info@cambiologics.com</a>.</p></form><div id="done" class="done" tabindex="-1" hidden><h3>Thank you. Your application has been sent.</h3><p>It has gone to our team at info@cambiologics.com. If you need to add or correct anything, write to us at the same address.</p></div></div></div><script>
+(function(){var f=document.getElementById('apply'),d=document.getElementById('done'),er=document.getElementById('err'),w=document.getElementById('why'),c=document.getElementById('whyc'),cv=document.getElementById('cv'),b=f.querySelector('button');
+if(/[?&]sent=1/.test(location.search)){f.hidden=true;d.hidden=false;d.focus()}
+f.noValidate=true;
+w.addEventListener('input',function(){c.textContent=(1200-w.value.length)+' characters left.'});
+function okay(x){return x.checkValidity()&&!(x.required&&!x.value.trim())&&!(x===cv&&cv.files[0]&&(cv.files[0].size>5242880||!/\.(pdf|docx?)$/i.test(cv.files[0].name)))}
+f.addEventListener('input',function(e){if(e.target.willValidate&&okay(e.target))e.target.removeAttribute('aria-invalid')});
+f.addEventListener('submit',function(e){var first=null;
+[].forEach.call(f.querySelectorAll('.field input,.field select,.field textarea'),function(x){if(okay(x))x.removeAttribute('aria-invalid');else{x.setAttribute('aria-invalid','true');first=first||x}});
+if(first){e.preventDefault();var l=f.querySelector('label[for="'+first.id+'"]').firstChild.textContent;er.textContent=first===cv&&cv.value?'Your CV must be a PDF or Word file of 5 MB or less.':(first.value.trim()?'Check this answer: ':'Please fill in: ')+l+'.';er.hidden=false;first.focus();return}
+er.hidden=true;f.querySelector('[name=_subject]').value='Internship application: '+document.getElementById('name').value.trim()+', '+document.getElementById('area').value;
+b.disabled=true;b.textContent='Sending…'});
+window.addEventListener('pageshow',function(){b.disabled=false;b.textContent='Send application'})})();
+</script></div></section>

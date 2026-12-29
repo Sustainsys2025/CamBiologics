@@ -160,6 +160,31 @@ SHELL = """<!DOCTYPE html>
 FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
 
 
+# ------------------------------------------------------- partners strip (home)
+# To add a partner: put its logo in assets/partners/ and add one line here.
+# List only organisations that have agreed to be named.
+PARTNERS = [
+    ("Sustainsys AI", "https://sustainsys.co.uk/", "sustainsys.webp"),
+    ("IntelliQuest Tech", "https://intelliquest.uk/", "intelliquest.webp"),
+    ("Sevanta Health", "https://sevanta.uk/", "sevanta.svg"),
+]
+
+
+def partners_html() -> str:
+    def items(copy: bool) -> str:
+        attrs = ' class="copy" aria-hidden="true"' if copy else ""
+        tab = ' tabindex="-1"' if copy else ""
+        return "".join(
+            '<li%s><a href="%s" target="_blank" rel="noopener"%s><img src="assets/partners/%s" alt=""><span>%s</span></a></li>'
+            % (attrs, url, tab, logo, name) for name, url, logo in PARTNERS)
+    # each half must be wider than the widest screen, so short lists are repeated
+    reps = max(1, -(-10 // len(PARTNERS)))
+    track = items(False) + items(True) * (2 * reps - 1)
+    return ('<section class="partners" aria-label="Partners and collaborators">'
+            '<p class="plabel">Partners &amp; collaborators</p>'
+            '<div class="pview"><ul class="ptrack">%s</ul></div></section>' % track)
+
+
 FIG = re.compile(r"\{\{fig:([a-z]+)\}\}")
 
 
@@ -189,7 +214,7 @@ def build() -> int:
                 raise SystemExit("%s: no figure called %r" % (path.name, name))
             return '<div class="scroller" tabindex="0" role="group" aria-label="Figure">%s</div>' % drawings[name]
 
-        body = FIG.sub(figure, body)
+        body = FIG.sub(figure, body).replace("{{partners}}", partners_html())
         out = meta.get("out", path.name)
         html = SHELL.format(
             title=meta["title"],

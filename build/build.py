@@ -162,13 +162,17 @@ FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
 
 # ------------------------------------------------------- partners strip (home)
 # To add a partner: put its logo in assets/partners/ and add one line here.
-# Add "wordmark" as a fourth item when the logo already contains the name.
+# Add "wordmark" as a fourth item (wide logo) or "initials" (compact logo)
+# when the logo already contains the name.
 # List only organisations that have agreed to be named.
 PARTNERS = [
     ("Novartis", "https://www.novartis.com/", "novartis.svg", "wordmark"),
     ("Sustainsys AI", "https://sustainsys.co.uk/", "sustainsys.webp"),
     ("IntelliQuest Tech", "https://intelliquest.uk/", "intelliquest.webp"),
     ("Sevanta Health", "https://sevanta.uk/", "sevanta.svg"),
+    ("AWS", "https://aws.amazon.com/", "aws.svg", "initials"),
+    ("Microsoft Azure", "https://azure.microsoft.com/", "azure.svg"),
+    ("Google Cloud", "https://cloud.google.com/", "google-cloud.svg"),
 ]
 
 
@@ -179,7 +183,7 @@ def partners_html() -> str:
         out = []
         for name, url, logo, *kind in PARTNERS:
             if kind:
-                inner = '<img class="wordmark" src="assets/partners/%s" alt="%s">' % (logo, name)
+                inner = '<img class="%s" src="assets/partners/%s" alt="%s">' % (kind[0], logo, name)
             else:
                 inner = '<img src="assets/partners/%s" alt=""><span>%s</span>' % (logo, name)
             out.append('<li%s><a href="%s" target="_blank" rel="noopener"%s>%s</a></li>' % (attrs, url, tab, inner))

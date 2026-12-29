@@ -166,13 +166,17 @@ FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
 # when the logo already contains the name.
 # List only organisations that have agreed to be named.
 PARTNERS = [
-    ("Novartis", "https://www.novartis.com/", "novartis.svg", "wordmark"),
-    ("Sustainsys AI", "https://sustainsys.co.uk/", "sustainsys.webp"),
-    ("IntelliQuest Tech", "https://intelliquest.uk/", "intelliquest.webp"),
+    ("Quantori", "https://quantori.com/", "quantori.webp", "wordmark"),
     ("Sevanta Health", "https://sevanta.uk/", "sevanta.svg"),
     ("AWS", "https://aws.amazon.com/", "aws.svg", "initials"),
-    ("Microsoft Azure", "https://azure.microsoft.com/", "azure.svg"),
+    ("Cell and Gene Therapy Catapult", "https://ct.catapult.org.uk/", "ct-catapult.webp", "initials"),
+    ("Sustainsys AI", "https://sustainsys.co.uk/", "sustainsys.webp"),
+    ("Novartis", "https://www.novartis.com/", "novartis.svg", "wordmark"),
+    ("East Ocyon Bio", "https://eastocyonbio.com/", "east-ocyon-bio.webp"),
     ("Google Cloud", "https://cloud.google.com/", "google-cloud.svg"),
+    ("British Society for Gene and Cell Therapy", "https://bsgct.org/", "bsgct.webp", "initials"),
+    ("IntelliQuest Tech", "https://intelliquest.uk/", "intelliquest.webp"),
+    ("Microsoft Azure", "https://azure.microsoft.com/", "azure.svg"),
 ]
 
 

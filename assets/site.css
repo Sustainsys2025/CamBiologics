@@ -578,7 +578,7 @@ button.btn { cursor: pointer; }
 .partners { background: #fff; border-bottom: 1px solid var(--line); padding: 34px 0 14px; }
 .plabel { margin: 0; padding: 0 44px; font: 500 .78rem/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
 .pview { overflow: hidden; }
-.ptrack { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; animation: partners 80s linear infinite; }
+.ptrack { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; animation: partners 110s linear infinite; }
 .pview:hover .ptrack, .pview:focus-within .ptrack { animation-play-state: paused; }
 .ptrack a { display: flex; align-items: center; gap: 16px; height: 98px; padding: 0 44px; color: var(--ink); text-decoration: none; white-space: nowrap; font: 500 1.12rem/1 var(--sans); }
 .ptrack a:hover { color: var(--teal); }

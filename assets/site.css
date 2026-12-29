@@ -574,26 +574,26 @@ button.btn { cursor: pointer; }
 .js .diagram.in .fade { opacity: 1; transition: opacity .8s ease-out .5s; }
 @media (prefers-reduced-motion: reduce) { .js .diagram .draw { stroke-dashoffset: 0; } .js .diagram .fade { opacity: 1; } }
 
-/* partners strip: runs right to left, pauses on hover or keyboard focus */
-.partners { display: flex; align-items: center; background: #fff; border-bottom: 1px solid var(--line); }
-.plabel { flex: none; margin: 0; padding: 0 var(--s4) 0 max(var(--s3), calc((100vw - var(--wrap)) / 2 + var(--s3))); font: 500 .72rem/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
-.pview { flex: 1; min-width: 0; overflow: hidden; border-left: 1px solid var(--line); mask-image: linear-gradient(90deg, transparent, #000 70px, #000 calc(100% - 70px), transparent); }
-.ptrack { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; animation: partners 60s linear infinite; }
+/* partners strip: label above, logos below across the full width; runs right to left, pauses on hover or focus */
+.partners { background: #fff; border-bottom: 1px solid var(--line); padding: 34px 0 14px; }
+.plabel { margin: 0; padding: 0 44px; font: 500 .78rem/1.6 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--teal); }
+.pview { overflow: hidden; }
+.ptrack { display: flex; width: max-content; margin: 0; padding: 0; list-style: none; animation: partners 80s linear infinite; }
 .pview:hover .ptrack, .pview:focus-within .ptrack { animation-play-state: paused; }
-.ptrack a { display: flex; align-items: center; gap: 16px; padding: 26px 44px; color: var(--ink); text-decoration: none; white-space: nowrap; font: 500 1.12rem/1 var(--sans); }
+.ptrack a { display: flex; align-items: center; gap: 16px; height: 98px; padding: 0 44px; color: var(--ink); text-decoration: none; white-space: nowrap; font: 500 1.12rem/1 var(--sans); }
 .ptrack a:hover { color: var(--teal); }
 .ptrack a:focus-visible { outline-offset: -6px; }
 .ptrack img { height: 50px; width: auto; max-width: none; }
+.ptrack img.wordmark { height: 30px; }
 @keyframes partners { to { transform: translateX(-50%); } }
 @media (max-width: 960px) {
-  .partners { display: block; padding-top: 20px; }
-  .plabel { padding: 0 var(--s3); text-align: center; }
-  .pview { border-left: 0; }
-  .ptrack a { padding: 18px 26px; font-size: 1rem; gap: 12px; }
+  .partners { padding: 24px 0 8px; }
+  .plabel { padding: 0 26px; }
+  .ptrack a { height: 78px; padding: 0 26px; font-size: 1rem; gap: 12px; }
   .ptrack img { height: 40px; }
+  .ptrack img.wordmark { height: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pview { mask-image: none; }
-  .ptrack { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
+  .ptrack { animation: none; width: auto; flex-wrap: wrap; }
   .ptrack .copy { display: none; }
 }

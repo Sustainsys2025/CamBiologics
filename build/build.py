@@ -162,8 +162,10 @@ FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
 
 # ------------------------------------------------------- partners strip (home)
 # To add a partner: put its logo in assets/partners/ and add one line here.
+# Add "wordmark" as a fourth item when the logo already contains the name.
 # List only organisations that have agreed to be named.
 PARTNERS = [
+    ("Novartis", "https://www.novartis.com/", "novartis.svg", "wordmark"),
     ("Sustainsys AI", "https://sustainsys.co.uk/", "sustainsys.webp"),
     ("IntelliQuest Tech", "https://intelliquest.uk/", "intelliquest.webp"),
     ("Sevanta Health", "https://sevanta.uk/", "sevanta.svg"),
@@ -174,11 +176,16 @@ def partners_html() -> str:
     def items(copy: bool) -> str:
         attrs = ' class="copy" aria-hidden="true"' if copy else ""
         tab = ' tabindex="-1"' if copy else ""
-        return "".join(
-            '<li%s><a href="%s" target="_blank" rel="noopener"%s><img src="assets/partners/%s" alt=""><span>%s</span></a></li>'
-            % (attrs, url, tab, logo, name) for name, url, logo in PARTNERS)
+        out = []
+        for name, url, logo, *kind in PARTNERS:
+            if kind:
+                inner = '<img class="wordmark" src="assets/partners/%s" alt="%s">' % (logo, name)
+            else:
+                inner = '<img src="assets/partners/%s" alt=""><span>%s</span>' % (logo, name)
+            out.append('<li%s><a href="%s" target="_blank" rel="noopener"%s>%s</a></li>' % (attrs, url, tab, inner))
+        return "".join(out)
     # each half must be wider than the widest screen, so short lists are repeated
-    reps = max(1, -(-10 // len(PARTNERS)))
+    reps = max(1, -(-16 // len(PARTNERS)))
     track = items(False) + items(True) * (2 * reps - 1)
     return ('<section class="partners" aria-label="Partners and collaborators">'
             '<p class="plabel">Partners &amp; collaborators</p>'

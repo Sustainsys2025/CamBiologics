@@ -5,11 +5,6 @@ Every page shares one header, one footer and one script, so a change to the
 navigation or the footer is made once here instead of in thirteen files.
 Run:  python3 build/build.py
 Output: plain static HTML in the site root, ready for GitHub Pages.
-
-Site switch:
-  python3 build/build.py off   every page shows "We'll be back soon"
-  python3 build/build.py on    the full site returns
-The setting is kept in build/switch.txt, so an ordinary build respects it.
 """
 import pathlib
 import re
@@ -162,44 +157,6 @@ SHELL = """<!DOCTYPE html>
 </html>
 """
 
-SWITCH = ROOT / "build" / "switch.txt"
-
-BACK_SOON = """<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>We&#8217;ll be back soon | CamBiologics</title>
-<meta name="description" content="The CamBiologics website will be back soon. Contact info@cambiologics.com.">
-<meta name="theme-color" content="#10262b">
-<link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="assets/site.css">
-<style>
-.soon { min-height: 100vh; display: flex; flex-direction: column; }
-.soon .wrap { flex: 1; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-top: 64px; padding-bottom: 64px; }
-.soon img { width: 120px; height: 120px; }
-.soon .name { font: 600 1.7rem/1 var(--sans); color: #fff; margin: 20px 0 48px; }
-.soon h1 { color: #fff; }
-.soon .lead { margin: 20px auto 0; color: #c3d6d4; }
-.soon .mail { margin: 36px 0 0; font-size: 1.1rem; }
-.soon footer { position: relative; z-index: 1; padding: 20px 24px; text-align: center; font-size: .85rem; color: #9fb3b1; }
-</style>
-</head>
-<body>
-<main class="soon band">
-  <div class="wrap">
-    <img src="assets/logo.png" alt="" width="120" height="120">
-    <p class="name">CamBiologics</p>
-    <h1>We&#8217;ll be back soon</h1>
-    <p class="lead">Our website is taking a short break. You can still reach us by email.</p>
-    <p class="mail"><a href="mailto:info@cambiologics.com">info@cambiologics.com</a></p>
-  </div>
-  <footer>&copy; 2026 Cambiologics Limited. Registered in England and Wales, company number 16924434.</footer>
-</main>
-</body>
-</html>
-"""
-
 FRONT = re.compile(r"^---\n(.*?)\n---\n", re.S)
 
 
@@ -247,7 +204,6 @@ FIG = re.compile(r"\{\{fig:([a-z]+)\}\}")
 
 
 def build() -> int:
-    offline = SWITCH.exists() and SWITCH.read_text(encoding="utf-8").strip() == "off"
     drawings = figures.render()
     pages = sorted(SRC.glob("*.html"))
     if not pages:
@@ -285,17 +241,10 @@ def build() -> int:
             footer=FOOTER,
             extra=meta.get("extra", ""),
         )
-        if offline:
-            html = BACK_SOON
         (ROOT / out).write_text(html, encoding="utf-8")
         print("built %-38s %6d bytes" % (out, len(html)))
-    print("SITE IS OFF: every page shows 'We'll be back soon'" if offline else "SITE IS ON")
     return 0
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        if sys.argv[1] not in ("on", "off"):
-            raise SystemExit("usage: python3 build/build.py [on|off]")
-        SWITCH.write_text(sys.argv[1] + "\n", encoding="utf-8")
     raise SystemExit(build())
